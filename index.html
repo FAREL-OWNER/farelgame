@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8e900"><title>FAREL CONTROL</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <button class="icon-btn menu" id="menuBtn" aria-label="Buka menu">☰</button>
+    <div class="brand-mini"><span class="brand-mark">☠</span><span>FAREL <b>CONTROL</b><small>DEVELOPER PANEL</small></span></div>
+    <button class="icon-btn yellow" id="themeBtn" aria-label="Ganti tema">◐</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow">WELCOME TO</span><h1>FAREL<span> CONTROL</span></h1><p>MORE THAN JUST TOOLS.</p><div class="hero-tags"><i>● AMAN</i><i>✦ CEPAT</i><i>★ STABIL</i></div></div>
+      <div class="hero-emblem"><div class="skull">☠</div><span>FC</span></div>
+      <div class="paint paint-one"></div><div class="paint paint-two"></div>
+    </section>
+
+    <section class="welcome section">
+      <div><span class="eyebrow">DASHBOARD</span><h2>Halo, Farel! <span>⚡</span></h2><p>Semua alat demo dalam satu tempat.</p></div>
+      <div class="status"><span class="pulse"></span> SYSTEM ONLINE</div>
+    </section>
+
+    <section class="stats grid3">
+      <article class="stat-card"><span class="stat-icon">▦</span><small>PROJECT</small><strong>08</strong><em>Workspace demo</em></article>
+      <article class="stat-card"><span class="stat-icon">⚡</span><small>TOOLS</small><strong>12</strong><em>Siap digunakan</em></article>
+      <article class="stat-card"><span class="stat-icon">◉</span><small>STATUS</small><strong>ON</strong><em>Mode lokal</em></article>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><div><span class="eyebrow">EXPLORE</span><h2>Menu Utama</h2></div><span class="count">04 MENU</span></div>
+      <div class="menu-grid">
+        <button class="feature-card" data-view="tools"><span class="feature-icon">⚙</span><b>TOOLS CENTER</b><small>Kumpulan utilitas demo</small><span class="arrow">↗</span></button>
+        <button class="feature-card" data-view="projects"><span class="feature-icon">▣</span><b>PROJECTS</b><small>Kelola workspace lokal</small><span class="arrow">↗</span></button>
+        <button class="feature-card" data-view="activity"><span class="feature-icon">◷</span><b>ACTIVITY</b><small>Riwayat aktivitas demo</small><span class="arrow">↗</span></button>
+        <button class="feature-card" data-view="settings"><span class="feature-icon">☷</span><b>SETTINGS</b><small>Pengaturan tampilan</small><span class="arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="section panel" id="dynamicPanel">
+      <div class="section-heading"><div><span class="eyebrow">QUICK ACCESS</span><h2>Tools Favorit</h2></div><span class="pill">LOCAL DEMO</span></div>
+      <div class="tool-list">
+        <button class="tool-row" data-tool="Catatan cepat"><span class="tool-symbol">✎</span><span><b>Catatan Cepat</b><small>Simpan catatan di halaman ini</small></span><span class="go">→</span></button>
+        <button class="tool-row" data-tool="Generator warna"><span class="tool-symbol">◈</span><span><b>Generator Warna</b><small>Buat palet warna acak</small></span><span class="go">→</span></button>
+        <button class="tool-row" data-tool="Pemeriksa teks"><span class="tool-symbol">Aa</span><span><b>Pemeriksa Teks</b><small>Hitung karakter dan kata</small></span><span class="go">→</span></button>
+      </div>
+    </section>
+    <section class="section note-box"><b>ℹ Tentang FAREL CONTROL</b><p>Panel antarmuka lokal untuk demo dan utilitas umum. Tidak mengakses kamera, mikrofon, SMS, kontak, lokasi, atau file pribadi perangkat.</p></section>
+  </main>
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-view="home"><span>⌂</span>Home</button>
+    <button class="nav-item" data-view="tools"><span>⚙</span>Tools</button>
+    <button class="nav-item" data-view="projects"><span>▣</span>Project</button>
+    <button class="nav-item" data-view="settings"><span>☷</span>Setting</button>
+  </nav>
+</div>
+<div class="modal-backdrop" id="modal"><div class="modal"><button class="close" id="closeModal">×</button><span class="eyebrow">FAREL TOOL</span><h2 id="modalTitle">Tools</h2><div id="modalBody"></div></div></div>
+<script src="app.js"></script>
+</body></html>
